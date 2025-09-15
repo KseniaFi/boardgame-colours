@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Кубик для настольной игры</title>
+    <title>Настольная игра с кубиком</title>
     <style>
         * {
             margin: 0;
@@ -18,17 +18,20 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            background: url('https://i.postimg.cc/qMq1YvLz/Yr-KIGrgyahw.jpg') no-repeat center center fixed;
+            background: url('https://i.postimg.cc/qMq1YvLz/Yr-KIGrgyahw.jpg') no-repeat center center;
             background-size: cover;
             font-family: Arial, sans-serif;
             overflow: hidden;
         }
         
         .dice-container {
-            width: 150px;
-            height: 150px;
+            width: 120px;
+            height: 120px;
             perspective: 1000px;
             cursor: pointer;
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
         }
         
         .dice {
@@ -44,17 +47,17 @@
             width: 100%;
             height: 100%;
             background: white;
-            border-radius: 15px;
+            border-radius: 12px;
             display: flex;
             justify-content: center;
             align-items: center;
-            box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.2), 0 0 20px rgba(0, 0, 0, 0.4);
+            box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.2), 0 0 15px rgba(0, 0, 0, 0.4);
             border: 2px solid #f0f0f0;
         }
         
         .dot {
-            width: 20px;
-            height: 20px;
+            width: 16px;
+            height: 16px;
             background: black;
             border-radius: 50%;
             position: absolute;
@@ -173,27 +176,27 @@
         
         /* Позиционирование граней кубика в 3D-пространстве */
         .face-1 {
-            transform: translateZ(75px);
+            transform: translateZ(60px);
         }
         
         .face-2 {
-            transform: rotateX(-90deg) translateZ(75px);
+            transform: rotateX(-90deg) translateZ(60px);
         }
         
         .face-3 {
-            transform: rotateY(90deg) translateZ(75px);
+            transform: rotateY(90deg) translateZ(60px);
         }
         
         .face-4 {
-            transform: rotateY(-90deg) translateZ(75px);
+            transform: rotateY(-90deg) translateZ(60px);
         }
         
         .face-5 {
-            transform: rotateX(90deg) translateZ(75px);
+            transform: rotateX(90deg) translateZ(60px);
         }
         
         .face-6 {
-            transform: rotateX(180deg) translateZ(75px);
+            transform: rotateX(180deg) translateZ(60px);
         }
         
         /* Анимация вращения */
